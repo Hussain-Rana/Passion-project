@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+<title>Vaccinations</title>
+<style>
+	body {
+		background-color:rgba(0,178,255,1.00);
+		
+	}
+	h1 {
+		color:blue;
+		text-align:center;
+		background-color:white;
+	}
+	
+	
+	h2 {
+			color:white;
+		text-align:center;
+		font-style:oblique;
+	}
+	#Flu {
+		color:white;
+		text-align:center;
+		font-style:oblique;
+		
+	}
+		p {
+			color:white;
+			text-align:center;
+		}
+	}
+	h1 {
+	text-align:center;
+	color:rgba(255,255,255,1.00);
+	background-color:rgba(10,255,0,1.00);	
+		
+	}
+	#Vac-opening-info  {
+		
+		text-align:right;
+		color:white;
+		line-height:25px;
+		font-size:22px;
+	}
+	.vacpage {
+		display:flex;
+		align-items:center;
+		gap:50px;
+		background-color:rgba(255,168,0,1.00);
+	}
+	
+	#options {
+		color:rgba(0,20,255,1.00);
+		background-color:rgba(255,255,255,1.00);
+		text-align:center;
+		font-size:25px;
+	}
+	
+	.Vaccinations {
+		
+		display:flex;
+		align-items:center;
+		gap:20px;
+		color:rgba(0,255,34,1.00);
+	    background-color:rgba(255,255,255,1.00);
+	}
+	
+	.Covid19-info {
+		display:flex;
+		align-items:center;
+		gap:50px;
+		color:white;
+		background-color:rgba(255,81,0,1.00)
+	}
+	#Covid {
+		text-align:center;
+		color:white;	
+	}
+	</style>
+</head>
+
+<body>
+	<h1>Vaccinations</h1>
+	
+	<div class="vacpage"><p id="Vac-opening-info">Vaccinations are an important part of healthcare to help protect<br> against diseases and nasty bugs, and to keep each other safe and healthy.<br>
+Amcal pharmacies are proud to play a crucial role<br> in vaccinating Aussie families – whether it’s helping grandparents to get<br> vaccinated prior to meeting little ones, supporting our communities<br> throughout the pandemic by administering COVID-19 vaccinations,<br> or being there for your yearly flu shot.</p>
+	
+	<img src="https://www.amcal.com.au/wp-content/uploads/2024/06/NIP-Meningitis-image-1020x942-1-832x768.webp" alt="vacpage" width="400"></div>
+	
+	<h3 id="options"> Choose one of these Vaccine options</h3>
+	
+	<div class="Vaccinations">
+	<ul>
+	<li>Flu</li>	
+	<li>Covid-19</li>
+	<li>Travel</li>
+	<li>Family</li>
+	<li>National Immunisation Program</li>
+	</ul>	
+	<img src="https://www.westtorrens.sa.gov.au/files/assets/public/v/1/services/health/immunisation.jpg?dimension=pageimage&w=480" alt="Patient" width="300">
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrzM8V0WnNSOdle2gO_NDQGlMHjcSQtQ92yz1DQsDD6g&s=10" width="215">
+	</div>
+	
+	
+	<h2 id="Covid"> Covid-19 Vaccinations<br>
+	A+ Health Services</h2>
+	
+	<div class="Covid19-info"><p>Amcal pharmacies are committed to protecting their communities from the COVID-19 virus.<br>
+Select Amcal pharmacies are approved vaccination providers for the Pfizer,<br> Moderna and Novavax COVID-19 vaccines,<br> helping to provide COVID-19 immunisation for our<br> local areas and the community.
+When it’s you or your loved ones’ <br>turn to get vaccinated, you can book appointments to get your first,<br> second, and booster doses of <br>the COVID-19 vaccine that’s right for you.
+Book your Pfizer,<br> Moderna or Novavax vaccination today.</p>
+	
+	<img src="https://www.amcal.com.au/wp-content/uploads/2024/01/140167-Amcal-COVID-19-Webpage-Update-VaccinationDestination-665x385-2.jpg.webp" width="700" height="400">  </div>
+	
+	<h1 id="Flu">Flu Vaccinations</h1>
+	
+	<h2>Fight the flu</h2>
+	
+	<p>Getting a yearly vaccination is one of the best ways to help you fight the flu and protect yourself and your loved ones.1 ​
+
+As flu strains are constantly evolving, an annual shot ensures you have the most up-to-date protection against the current circulating strains.2 ​
+
+With the Australian flu season typically peaking between June and September, vaccinating ahead of winter (April or May) provides optimal coverage for the peak season.3
+
+		<img src="https://www.amcal.com.au/wp-content/uploads/2026/03/161222-Amcal-Flu26-HP-Banners-1400x380-V1-1024x278.jpg.webp">
+</p>
+	<h2> Who should get vaccinated</h2>
+	
+	<p>The influenza/flu vaccine is recommended for all individuals aged 6 months and older. Implementing routine immunization not only protects the vaccinated individual but also establishes herd immunity to safeguard vulnerable populations, such as infants under 6 months who are ineligible for inoculation. Consequently, higher community vaccination rates significantly suppress viral transmission pathways.</p>
+	
+	
+	<h2>Is the flu vaccination flu</h2>
+	
+	<p>The Australian Government’s National Immunisation Program (NIP) provides a free flu vaccination to the following eligible Medicare card holders<br>People aged 65 and older
+Pregnant women (at any stage of pregnancy)<br>Aboriginal and Torres Strait Islander people aged 6 months and over<br>People with certain medical conditions that increase their risk of severe influenza – learn more here
+Children aged 6 months to less than 5 years*<br>*Minimum age requirements apply for pharmacy vaccination and vary by state.
+</p>
+	
+	<img src="https://www.amcal.com.au/wp-content/uploads/2026/03/shutterstock_2297780343-RGB-Extend-scaled.jpg.webp" alt="amcal">
+	
+	<img src="https://www.amcal.com.au/wp-content/uploads/2026/03/shutterstock_2220076647-RGB-scaled.jpg.webp" alt="amcal-2">
+	
+</body>
+</html>
